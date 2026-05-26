@@ -10,4 +10,9 @@ async function sendSMS(phone, message) {
   // TODO: integrate with Twilio
 }
 
-module.exports = { sendEmail, sendSMS };
+async function sendPushNotification(userId, title, body) {
+  console.log(`[Push] User: ${userId} | ${title}: ${body}`);
+  // TODO: integrate with Firebase FCM
+}
+
+module.exports = { sendEmail, sendSMS, sendPushNotification };
