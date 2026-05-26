@@ -5,7 +5,7 @@ const config = {
     name: process.env.DB_NAME || 'appdb',
   },
   api: {
-    timeout: 5000,
+    timeout: 8000,
     retries: 3,
     baseUrl: process.env.API_URL || 'http://localhost:3000',
   },
